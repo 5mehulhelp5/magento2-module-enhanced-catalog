@@ -54,7 +54,9 @@ Works in both, with no extra module.
 
 Tested: Magento Open Source 2.4.9 and 2.4.8-p5 with PHP 8.4, and 2.4.7-p10 with PHP 8.3.
 
-Not tested: 2.4.6 and older, PHP 7.4, Adobe Commerce, a second website.
+Also tested on Adobe Commerce 2.4.9, and on Adobe Commerce 2.4.9 with B2B 1.5.3, in production mode: the descending order of a category, in Luma and Hyvä.
+
+Not tested: 2.4.6 and older, PHP 7.4, a second website.
 
 ## Installation and update
 
